@@ -3,9 +3,9 @@ spring:
     name: movieflix
 
   datasource:
-    url: jdbc:postgresql://localhost:5433/movieflix
-    username: postgres
-    password: postgres
+    url: ${url}
+    username: ${user}
+    password: ${password}
     driver-class-name: org.postgresql.Driver
 
   jpa:
@@ -17,4 +17,4 @@ spring:
 
 movieflix:
   security:
-    secret: "ADSFASIFSF89898FASGSA82439FASFSAHGShdsad989"
+    secret: ${key}
